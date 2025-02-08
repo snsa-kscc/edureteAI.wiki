@@ -2,4 +2,6 @@
 
 Here we are going to jot down some stuff which is kinda important.
 
-## Upstash redis has only 10k operations.
+## Key points:
+
+* Upstash redis has only 10k operations. We have to monitor usage and if we hit limit often, we have to consider upgrading or going to another provider. If we go to another provider, we will have to migrate saved chats or start from zero. Up to discussion. 

@@ -24,5 +24,11 @@ Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (pro
 
 ### Github Projects - https://github.com/users/snsa-kscc/projects/1:
 
-Taskovi tu idu na ovaj [kanban](https://en.wikipedia.org/wiki/Kanban) kanban board, 
+Taskovi tu idu na ovaj [kanban](https://en.wikipedia.org/wiki/Kanban) board i logicno idu iz backloga u ready, pa u progress pa u review pa u done kak se naprave. Nema neke mudrosti. 
 
+Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanali kod Discorda tak da je moja preporuka da to ne koristimo jer je overkill. 
+
+***
+***
+
+Lorem

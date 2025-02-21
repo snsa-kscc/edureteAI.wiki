@@ -41,7 +41,7 @@ To je ovo. Zgodno za announcements jer ne treba bit logiran za procitati.
 
 ![Untitled-2025-02-21-0213](https://github.com/user-attachments/assets/fbf03d2a-3f34-4347-8889-d69dc48f0e4d)
 
-LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave na tebe. Privid memorije je u tome sto svakim novim promptom/inputom ti saljes cjelokupnu komunikaciju koja je bila napravljena s LLMom u tom prozoru. To je moguce jer LLMovi imaju velik context window, odnosno broj tokena koji mogu primiti. Token je najmanja jedinica funkcioniranja LLMova. Opet se referenciram na Karpathyjev [video](https://www.youtube.com/watch?v=7xTGNNLPyMI) gdje je on super objasnio. 
+LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave na tebe. Privid memorije je u tome sto svakim novim promptom/inputom ti saljes cjelokupnu komunikaciju koja je bila napravljena s LLMom u tom prozoru. To je moguce jer LLMovi imaju velik context window, odnosno broj tokena koji mogu primiti. Token je najmanja jedinica funkcioniranja LLMova. Opet se referenciram na Karpathyjev [video](https://www.youtube.com/watch?v=7xTGNNLPyMI) gdje je on super objasnio jer je sensei. 
 
 * vision model/multimodalan model - onaj koji uz tekst prima i sliku
 * thinking/reasoning model - onaj koji upotrebljava chain of thought, odnosno [system 2](https://thedecisionlab.com/reference-guide/philosophy/system-1-and-system-2-thinking) thinking za razliku od chat modela - [vise ovdje](https://www.youtube.com/watch?v=8-rEFXgMSTk)

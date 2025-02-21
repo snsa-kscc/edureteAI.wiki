@@ -1,6 +1,6 @@
 # Welcome to the edureteAI wiki!
 
-Pisem ovo da smo svi na istoj stranici i da su stvari transparentne. Zelja mi je da svatko zna sto se radi i da su bitni taskovi na 2 klika.
+Pisem ovo kao nacelni vibe check da smo svi na istoj stranici i da su stvari transparentne. Zelja mi je da svatko zna sto se radi i da su bitni taskovi na 2 klika.
 
 # Kanali komunikacije
 

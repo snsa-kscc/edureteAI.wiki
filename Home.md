@@ -12,7 +12,7 @@ Sluzi za brzu i hitnu komunikaciju jer vidimo da whatsapp nije skalabilan, cim i
 
 ## Discord: 
 
-Centralno mjesto za discovery/discussion/idea dump. Sve prolazi, u buducnosti se mogu otvoriti vise kanala (news, announcements, development, memes...), u buducnosti ce se svakako prebaciti server u community pa se dobije vise mogucnosti, tipa kanal koji je forum (sa topicima, filterima tipa ovo https://discord.com/channels/714501525455634453/1006460192738783282 ). Zasad je ovako kako jest dovoljno. Sugeriram koristenje tredova, DMs su pozeljni. Ideja je da tu diskutiramo sve, onda tu ideje umiru ili se formiraju u taskove/issue. 
+Centralno mjesto za discovery/discussion/idea dump. Sve prolazi, u buducnosti se mogu otvoriti vise kanala (news, announcements, development, memes...), u buducnosti ce se svakako prebaciti server u community pa se dobije vise mogucnosti, tipa kanal koji je forum (sa topicima, filterima tipa ovo https://discord.com/channels/714501525455634453/1006460192738783282). Zasad je ovako kako jest dovoljno. Sugeriram koristenje tredova, DMs su pozeljni. Ideja je da tu diskutiramo sve, onda tu ideje umiru ili se formiraju u taskove/issue. 
 
 ## Github - https://github.com/snsa-kscc/edureteAI:
 

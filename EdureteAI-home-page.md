@@ -34,3 +34,7 @@ Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanal
 ***
 
 # Nomenklatura aka glosarij
+
+![Untitled-2025-02-21-0213](https://github.com/user-attachments/assets/fbf03d2a-3f34-4347-8889-d69dc48f0e4d)
+
+

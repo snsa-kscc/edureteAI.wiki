@@ -16,11 +16,11 @@ Centralno mjesto za discovery/discussion/idea dump. Sve prolazi, u buducnosti se
 
 ## Github - https://github.com/snsa-kscc/edureteAI:
 
-Bez brige, nikog ne prisiljavam na logiranje, lol. Ovo je centralni project management tool i mjesto gdje se nalazi kod baza. Kod baza je public, sto znaci da svatko moze doprinositi kodu. To se radi kroz pull requeste gdje vi forkate ovaj repo, napravite promjenu i posaljete meni da ja to vidim i ubacim. Normalno, za to trebate imati neko znanje i volju, to ja samo kazem da postoji ta mogucnost i meni je sasvim ok. 
+Bez brige, nikog ne prisiljavam na logiranje, lol. Ovo je centralni project management tool i mjesto gdje se nalazi kodbaza. Kodbaza je public, sto znaci da svatko moze doprinositi kodu. To se radi kroz pull requeste gdje vi forkate ovaj repo, napravite promjenu i posaljete meni da ja to vidim i ubacim. Normalno, za to trebate imati neko znanje i volju, to ja samo kazem da postoji ta mogucnost i meni je sasvim ok. 
 
 ### Github issues - https://github.com/snsa-kscc/edureteAI/issues:
 
-Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (projekt managera), roli koju sad radi Katarina. U buducnosti tu mogu biti bilo kakve stvari, ne samo vezane za development. Biti ce posla oko marketinga. Ideja je tu popisati sve discussione koje smo definirali u taskove i koji ce se trebati odraditi. Tu mozemo staviti filtere, asajnati task odredjenoj osobi. Issue moze otvoriti bilo tko jer je projekt javni, tak da nakon neke diskusije koja je usla u task, to moze svatko napravit. 
+Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (projekt managera), role koju sad hendla Katarina. U buducnosti tu mogu biti bilo kakve stvari, ne samo vezane za development. Biti ce posla oko marketinga. Ideja je tu popisati sve discussione koje smo definirali u taskove i koji ce se trebati odraditi. Tu mozemo staviti filtere, asajnati task odredjenoj osobi. Issue moze otvoriti bilo tko jer je projekt javni, obicno nakon neke diskusije koja se pretvorila u task. 
 
 ### Github Projects - https://github.com/users/snsa-kscc/projects/1:
 

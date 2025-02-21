@@ -1,10 +1,10 @@
 # Welcome to the edureteAI wiki!
 
-Uzmite ovo sve sa zrnom soli i koristite za sve zdrav razum. 
+Pisem ovo da smo svi na istoj stranici i da su stvari transparentne. Zelja mi je da svatko zna sto se radi i da su bitni taskovi na 2 klika.
 
 # Kanali komunikacije
 
-Ideja: Smanjiti chore komunikaciju na minimum, imati sve sudionike u loopu. Biti max ucinkoviti i max lean. 
+Ideja: Smanjiti chore komunikaciju na minimum, imati sve sudionike u loopu. Biti max ucinkoviti i max lean. Smanjiti birokraciju (koje nazalost mora biti jer u protivnom su svi izgubljeni) i biti agilan (koliko god ne volim tu metodologiju).
 
 ## Whatsapp grupa: 
 
@@ -12,5 +12,17 @@ Sluzi za brzu i hitnu komunikaciju jer vidimo da whatsapp nije skalabilan, cim i
 
 ## Discord: 
 
-Centralno mjesto za discovery/discussion/idea dump. Sve prolazi, u buducnosti se mogu otvoriti vise kanala (news, announcements, development, memes...), u buducnosti ce se svakako prebaciti kanal u community pa se dobije vise mogucnosti, tipa kanal koji je forum (sa topicima, filterima tipa ovo https://discord.com/channels/714501525455634453/1006460192738783282 ). Zasad je ovako kako jest dovoljno. Sugeriram koristenje tredova, DM su pozeljni. 
+Centralno mjesto za discovery/discussion/idea dump. Sve prolazi, u buducnosti se mogu otvoriti vise kanala (news, announcements, development, memes...), u buducnosti ce se svakako prebaciti kanal u community pa se dobije vise mogucnosti, tipa kanal koji je forum (sa topicima, filterima tipa ovo https://discord.com/channels/714501525455634453/1006460192738783282 ). Zasad je ovako kako jest dovoljno. Sugeriram koristenje tredova, DM su pozeljni. Ideja je da tu diskutiramo sve, onda tu ideje umiru ili se formiraju u taskove/issue. 
+
+## Github:
+
+Bez brige, nikog ne prisiljavam na logiranje, lol. Ovo je centralni project management tool i mjesto gdje se nalazi kod baza. Kod baza je public, sto znaci da svatko moze doprinositi kodu. To se radi kroz pull requeste gdje vi forkate ovaj repo, napravite promjenu i posaljete meni da ja to vidim i ubacim. Normalno, za to trebate imati neko znanje i volju, to ja samo kazem da postoji ta mogucnost i meni je sasvim ok. 
+
+### Github issues - https://github.com/snsa-kscc/edureteAI/issues:
+
+Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (projekt managera), roli koju sad radi Katarina. U buducnosti tu mogu biti bilo kakve stvari, ne samo vezane za development. Biti ce posla oko marketinga. Ideja je tu popisati sve discussione koje smo definirali u taskove i koji ce se trebati odraditi. Tu mozemo staviti filtere, asajnati task odredjenoj osobi. 
+
+### Github Projects - https://github.com/users/snsa-kscc/projects/1:
+
+Taskovi tu idu na ovaj [kanban](https://en.wikipedia.org/wiki/Kanban) kanban board, 
 

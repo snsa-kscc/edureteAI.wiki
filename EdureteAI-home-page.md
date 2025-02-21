@@ -39,3 +39,4 @@ Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanal
 
 LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave na tebe. Privid memorije je u tome sto svakim novim promptom/inputom ti saljes cjelokupnu komunikaciju koja je bila napravljena s LLMom u tom prozoru. To je moguce jer LLMovi imaju velik context window, odnosno broj tokena koji mogu primiti. Token je najmanja jedinica funkcioniranja LLMova. Opet se referenciram na Karpathyjev [video](https://www.youtube.com/watch?v=7xTGNNLPyMI) gdje je on super objasnio. 
 
+Ovo je prvi draft, nadopunjavam kako se sjetim.

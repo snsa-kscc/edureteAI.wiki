@@ -45,6 +45,7 @@ LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave 
 
 * vision model/multimodalan model - onaj koji uz tekst prima i sliku
 * thinking/reasoning model - onaj koji upotrebljava chain of thought, odnosno [system 2](https://thedecisionlab.com/reference-guide/philosophy/system-1-and-system-2-thinking) thinking za razliku od chat modela - [vise ovdje](https://www.youtube.com/watch?v=8-rEFXgMSTk)
+* markdown - LLM isbacuje van vama iskljucivo [unicode karaktere](https://en.wikipedia.org/wiki/List_of_Unicode_characters), no odredjena kombinacija unicode karaktera triga [LaTeX](https://en.wikipedia.org/wiki/LaTeX) _parser_ koji onda lijepo oblikuje matematicku notaciju. Da jos malo zakompliciram stvar, edurete app koristi poseban flavor LaTeXa koji se zove [KaTeX](https://katex.org/) koji, you guessed it, ima svoju posebnu notaciju. Ideja je dakle bila hvatati latex kombinaciju unicode karaktera, prebaciti ih da budu katex friendly i onda tek katex _parser_ hvata tu kombu i lijepo je formatira. Preporucam [ovaj](https://www.youtube.com/watch?v=_PPWWRV6gbA) video i [ovo](https://www.youtube.com/watch?v=sGGddLsrKpE) da skontate o cemu se radi. 
 
 Ovo je prvi draft, nadopunjavam kako se sjetim.
 

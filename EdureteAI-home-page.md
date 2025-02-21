@@ -4,7 +4,7 @@ Pisem ovo da smo svi na istoj stranici i da su stvari transparentne. Zelja mi je
 
 # Kanali komunikacije
 
-Ideja: Smanjiti chore komunikaciju na minimum, imati sve sudionike u loopu. Biti max ucinkoviti i max lean. Smanjiti birokraciju (koje nazalost mora biti jer u protivnom su svi izgubljeni) i biti agilan (koliko god ne volim tu metodologiju).
+Ideja: Smanjiti chore komunikaciju na minimum, imati sve sudionike u loopu. Biti max ucinkoviti i max lean. Smanjiti birokraciju (koje nazalost mora biti jer u protivnom su svi izgubljeni) i biti agilan (koliko god ne volim tu metodologiju jer se bastardizira iako je u sasvim ok u svojoj srzi).
 
 ## Whatsapp grupa: 
 

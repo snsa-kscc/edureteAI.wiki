@@ -30,7 +30,9 @@ Prakticno to izgleda ovako. Dogovorimo se da se radi refactor system prompta, ug
 
 Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanali kod Discorda tak da je moja preporuka da to ne koristimo jer je overkill. 
 
-### Github Wiki - to je ovo. Zgodno za announcements jer ne treba bit logiran za procitati. 
+### Github Wiki
+
+To je ovo. Zgodno za announcements jer ne treba bit logiran za procitati. 
 
 ***
 ***

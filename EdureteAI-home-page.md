@@ -31,4 +31,4 @@ Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanal
 ***
 ***
 
-# Nomenklatura
+# Nomenklatura aka glosarij

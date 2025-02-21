@@ -43,5 +43,7 @@ To je ovo. Zgodno za announcements jer ne treba bit logiran za procitati.
 
 LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave na tebe. Privid memorije je u tome sto svakim novim promptom/inputom ti saljes cjelokupnu komunikaciju koja je bila napravljena s LLMom u tom prozoru. To je moguce jer LLMovi imaju velik context window, odnosno broj tokena koji mogu primiti. Token je najmanja jedinica funkcioniranja LLMova. Opet se referenciram na Karpathyjev [video](https://www.youtube.com/watch?v=7xTGNNLPyMI) gdje je on super objasnio. 
 
+* vision model/multimodalan model - onaj koji uz tekst prima i sliku
+
 Ovo je prvi draft, nadopunjavam kako se sjetim.
 

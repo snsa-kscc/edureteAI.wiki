@@ -26,7 +26,7 @@ Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (pro
 
 Taskovi tu idu na ovaj [kanban](https://en.wikipedia.org/wiki/Kanban) board i logicno idu iz backloga u ready, pa u progress pa u review pa u done kak se naprave. Nema neke mudrosti. Da ovo editirate, vam ja moram dat rolu. Ako hocete, sibnite github username. 
 
-Prakticno to izgleda ovako. Dogovorimo se da se radi refactor system prompta, uglavimo sve na diskordu, Katarina meni otvara task i stavlja mi u backlog il ready, ovisno kolko je hitno (backlog je manje hitno od ready), kad mi dodje na red, stavljam si da je in progress, kad zavrsim prebacim ga Nini na review, ona pogleda i verificira da je ok i sutne ga u done. I to je u kratkim crtama projektni management softverskih firmi. 
+Prakticno to izgleda ovako. Dogovorimo se da se radi refactor system prompta, uglavimo sve na Discordu, Katarina meni otvara task i stavlja mi u backlog il ready, ovisno kolko je hitno (backlog je manje hitno od ready), kad mi dodje na red, stavljam si da je in progress, kad zavrsim prebacim ga Nini na review, ona pogleda i verificira da je ok i sutne ga u done. I to je u kratkim crtama projektni management softverskih firmi. 
 
 Budete primijetili da postoje i Github Discussions koje su iste ko i forum kanali kod Discorda tak da je moja preporuka da to ne koristimo jer je overkill. 
 

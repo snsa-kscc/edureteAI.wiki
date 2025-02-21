@@ -20,7 +20,7 @@ Bez brige, nikog ne prisiljavam na logiranje, lol. Ovo je centralni project mana
 
 ### Github issues - https://github.com/snsa-kscc/edureteAI/issues:
 
-Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (projekt managera), roli koju sad radi Katarina. U buducnosti tu mogu biti bilo kakve stvari, ne samo vezane za development. Biti ce posla oko marketinga. Ideja je tu popisati sve discussione koje smo definirali u taskove i koji ce se trebati odraditi. Tu mozemo staviti filtere, asajnati task odredjenoj osobi. Issue moze otvoriti bilo tko jer je projekt javan, tak da nakon neke diskusije koja je usla u task, to moze svatko napravit. 
+Ovdje ja sebi pisem taskove koje trebam napraviti. U nacelu to je posao PMa (projekt managera), roli koju sad radi Katarina. U buducnosti tu mogu biti bilo kakve stvari, ne samo vezane za development. Biti ce posla oko marketinga. Ideja je tu popisati sve discussione koje smo definirali u taskove i koji ce se trebati odraditi. Tu mozemo staviti filtere, asajnati task odredjenoj osobi. Issue moze otvoriti bilo tko jer je projekt javni, tak da nakon neke diskusije koja je usla u task, to moze svatko napravit. 
 
 ### Github Projects - https://github.com/users/snsa-kscc/projects/1:
 

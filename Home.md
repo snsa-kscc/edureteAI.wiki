@@ -47,5 +47,15 @@ LLMovi su stateless, sto znaci da prime tvoj komad teksta i odgovore i zaborave 
 * thinking/reasoning model - onaj koji upotrebljava chain of thought, odnosno [system 2](https://thedecisionlab.com/reference-guide/philosophy/system-1-and-system-2-thinking) thinking za razliku od chat modela - [vise ovdje](https://www.youtube.com/watch?v=8-rEFXgMSTk)
 * markdown - LLM izbacuje van vama iskljucivo [unicode karaktere](https://en.wikipedia.org/wiki/List_of_Unicode_characters), no odredjena kombinacija unicode karaktera triga [LaTeX](https://en.wikipedia.org/wiki/LaTeX) _parser_ koji onda lijepo oblikuje matematicku notaciju. Da jos malo zakompliciram stvar, edurete app koristi poseban flavor LaTeXa koji se zove [KaTeX](https://katex.org/) koji, you guessed it, ima svoju posebnu kombinaciju karaktera koja triga parser. Ideja je dakle bila hvatati latex kombinaciju unicode karaktera, prebaciti ih da budu katex friendly i onda tek katex _parser_ hvata tu kombu i lijepo je formatira. Preporucam [ovaj](https://www.youtube.com/watch?v=_PPWWRV6gbA) video i [ovaj](https://www.youtube.com/watch?v=sGGddLsrKpE) da skontate o cemu se radi. 
 
+# Prijavljivanje gresaka
+
+Tagajte me u discord, a moze i DM. Dajte samo molim vas prije pogledajte status APIja.
+
+* https://status.openai.com/
+* https://status.anthropic.com/
+* https://status.fireworks.ai/
+* https://status.together.ai/
+* https://status.cloud.google.com/ - lupite `ctrl/cmd + f` i nadjite `gemini` i valjda je to to. Mislim, to je google, ni oni sami ne znaju jel im ista radi ili ne.
+
 Ovo je prvi draft, nadopunjavam kako se sjetim i kad bude potrebno.
 
